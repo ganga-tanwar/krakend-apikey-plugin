@@ -1,0 +1,1 @@
+# krakend-apikey-plugin
