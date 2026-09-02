@@ -1,0 +1,8 @@
+github.com/krakend/flatmap v1.2.0 h1:4NPncAKH7Ca/t878kbGlc/LPWLa+m4sgBhs8aT2Q1SY=
+github.com/krakend/flatmap v1.2.0/go.mod h1:FyCOoggdVlWr31+aQaOFvBxlMgYfCE5yuwInLbW1/jM=
+github.com/luraproject/lura/v2 v2.14.2-0.20260316170719-6d79b4ef723b h1:1RtLOET1Q/QeAzVzSeGGm//ORznXdTTVf+ICR2wKqZc=
+github.com/luraproject/lura/v2 v2.14.2-0.20260316170719-6d79b4ef723b/go.mod h1:52z+rZ/ddZNArYx0O84KQbYw4Bbkydl9DFPix+tX7Ng=
+github.com/valyala/fastrand v1.1.0 h1:f+5HkLW4rsgzdNoleUOB69hyT9IlD2ZQh9GyDMfb5G8=
+github.com/valyala/fastrand v1.1.0/go.mod h1:HWqCzkrkg6QXT8V2EXWvXCoow7vLwOFN002oeRzjapQ=
+golang.org/x/text v0.34.0 h1:oL/Qq0Kdaqxa1KbNeMKwQq0reLCCaFtqu2eNuSeNHbk=
+golang.org/x/text v0.34.0/go.mod h1:homfLqTYRFyVYemLBFl5GgL/DWEiH5wcsQ5gSh1yziA=
