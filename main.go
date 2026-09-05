@@ -6,6 +6,7 @@ import (
 	"net/http"
 	"net/url"
 	"strings"
+	"fmt"
 
 	"github.com/luraproject/lura/v2/proxy"
 )
@@ -33,8 +34,10 @@ func requestModifierFactory(config map[string]interface{}) func(interface{}) (in
 	}
 
 	return func(input interface{}) (interface{}, error) {
+		fmt.Printf("apikey-validator invoked, type=%T\n", input)
 		request, ok := input.(proxy.RequestWrapper)
 		if !ok {
+			fmt.Printf("apikey-validator unexpected type=%T\n", input)
 			return nil, errors.New("apikey-validator: unexpected request type")
 		}
 		if err := validator.validate(request.Headers(), request.Query()); err != nil {
